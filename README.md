@@ -1,2 +1,0 @@
-# academia-dominio-
-projeto pessoal
